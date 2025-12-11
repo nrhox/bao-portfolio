@@ -11,38 +11,77 @@ export type tProject = {
 };
 export const MyProjects: tProject[] = [
   {
-    id: "92jmd",
-    created_at: "21 Februari 2048",
+    id: "0quJcshLtb",
+    created_at: "2025-10-28",
+    status: "BERJALAN",
+    thumbnail: "https://ik.imagekit.io/bakultahu/bao-linkree.png",
+    title: "Web Portfolio - BAO",
+    description:
+      "Tugas membuat web portofolio seperti linktree dari Brain Academy Online",
+    url: "https://nrhox-portfolio-bao.netlify.app/",
+    summary: "Web portfolio seperti linkree",
+    tech: ["vue_js", "tailwind_css", "typescript"],
+  },
+  {
+    id: "zoXAKig4ab",
+    created_at: "2025-08-22",
+    status: "PERAWATAN",
+    title: "Glaze",
+    description:
+      "Glaze is a lightweight and fast HTTP router for Go like gin and chi style. It provides minimal overhead, clean API, and zero dependency (except stdlib).",
+    url: "https://github.com/nrhox/glaze",
+    tech: ["go"],
+  },
+  {
+    id: "GrtMFe45WU",
+    created_at: "2025-08-10",
+    status: "PERAWATAN",
+    title: "Light Gate",
+    description:
+      "The program starts a simple HTTP server to serve files and handle requests. It allows setting the server port, enabling verbose logging, and choosing a directory to serve files from. The server stops execution when the help flag is provided, showing usage information instead.",
+    url: "https://github.com/nrhox/lightgate",
+    tech: ["go"],
+  },
+  {
+    id: "TUG18lLryc",
+    created_at: "2025-07-13",
+    status: "PERAWATAN",
+    title: "Simple E-Commerse",
+    description: "Website e-commerse sederhana",
+    thumbnail: "https://ik.imagekit.io/bakultahu/toko-online.png",
+    url: "https://toko-nrhox.netlify.app/",
+    tech: ["react", "typescript", "styled_components"],
+  },
+  {
+    id: "2kzJWezJGT",
+    created_at: "2024-11-03",
     status: "MANGKRAK",
-    thumbnail:
-      "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=1244&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    title: "Database Design",
-    description: "Lorem ipsum dolor sit, ",
-    url: "https://122.com/dasdmkas",
-    summary: "Interactive geometric design platform",
-    tech: ["nodejs", "php"],
-  },
-  {
-    id: "129k",
-    created_at: "2008-09-16",
-    status: "PERAWATAN",
-    title: "Glaze Route",
-    thumbnail:
-      "https://images.unsplash.com/photo-1655793488799-1ffba5b22cbd?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    title: "Virtual Bank",
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste nemo asperiores soluta ipsa accusantium quasi quos porro non natus provident.",
-    tech: ["react", "go"],
+      "Proyek yang digunakan untuk uji coba cara kerja dan implementasi sistem perbankan secara sederhana",
+    url: "https://github.com/nrhox/virtual-bank",
+    tech: ["go", "typescript", "react", "tailwind_css"],
   },
   {
-    id: "29mxz0",
-    created_at: "2008-05-31",
-    status: "PERAWATAN",
+    id: "wLV6dqm08M",
+    created_at: "2024-12-07",
+    status: "MANGKRAK",
     title: "Exam App",
-    thumbnail:
-      "https://images.unsplash.com/photo-1755614136860-be1c06fa1400?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     description:
-      "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste nemo asperiores soluta ipsa accusantium quasi quos porro non natus provident.",
-    tech: ["react", "go", "tailwind_css"],
+      "Web yang digunakan untuk melalukan ujian secara daring dan meningkatkan keamanan dan meminimalisir kecurangan",
+    url: "https://github.com/nrhox/exam-app",
+    tech: ["go", "typescript", "react", "tailwind_css"],
+  },
+  {
+    id: "9ps4EH6G8Y",
+    created_at: "2022-10-28",
+    status: "BERJALAN",
+    title: "A 29 VAGTA",
+    thumbnail: "https://ik.imagekit.io/bakultahu/a29vagta.png",
+    description:
+      "Proyek web portfolio dan sebagai gallery untuk tempat penampung gambar atau video",
+    url: "https://a29vagta.netlify.app/",
+    tech: ["typescript", "react", "tailwind_css", "node_js", "express"],
   },
 ];
 export const FeaturedProjects = MyProjects.slice(0, 3);
