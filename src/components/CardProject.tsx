@@ -24,7 +24,7 @@ export default function CardProject({ data }: tProps) {
         <div className="text-black">
           <h2 className="line-clamp-4 text-xl font-semibold">{data.title}</h2>
           <p className="mt-2 line-clamp-4 text-base/tight">
-            {data.description}
+            {data.summary ?? data.description}
           </p>
         </div>
         <p className="mt-4 text-black select-none">
