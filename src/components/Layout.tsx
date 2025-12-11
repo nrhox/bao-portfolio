@@ -6,7 +6,7 @@ export default function Layout({ children }: { children: ReactNode }) {
   return (
     <div>
       <Navbar />
-      <main className="w-full">{children}</main>
+      <main className="w-full bg-white">{children}</main>
       <Footer />
     </div>
   );
