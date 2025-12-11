@@ -16,7 +16,9 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-20 w-full border-b-2 border-b-black bg-white py-3 sm:py-0">
+    <header
+      className={`${open ? "fixed" : "sticky"} top-0 z-20 w-full border-b-2 border-b-black bg-white py-3 sm:py-0`}
+    >
       <div className="container flex w-full justify-between">
         <div className="flex items-center">
           <div className="bg-black px-5 py-2 font-bold text-white">LOGO</div>
@@ -76,8 +78,8 @@ export default function Navbar() {
       </div>
 
       {open && (
-        <div className="animate-slideUp fixed right-0 bottom-0 left-0 z-10 h-[calc(100vh-64px)] border-t border-black bg-white sm:hidden">
-          <div className="flex flex-col gap-8 py-2">
+        <div className="z-10 mt-3 h-screen border-t border-black bg-white sm:hidden">
+          <div className="flex flex-col gap-8">
             <ul className="flex flex-col text-xl font-semibold">
               {menus.map((item, i) => (
                 <li
@@ -88,7 +90,7 @@ export default function Navbar() {
                     to={item.path}
                     onClick={() => setOpen(false)}
                     draggable={false}
-                    className="block px-6 py-3 select-none active:scale-95 [.active]:bg-black [.active]:text-white"
+                    className="block px-6 py-2.5 select-none active:scale-95 [.active]:bg-black [.active]:text-white"
                   >
                     {item.label}
                   </NavLink>
