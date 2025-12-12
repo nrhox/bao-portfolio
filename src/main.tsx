@@ -1,13 +1,13 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import "./index.css";
-import App from "./App.tsx";
 import { createBrowserRouter, RouterProvider } from "react-router";
+import App from "./App.tsx";
+import NotFoundComponent from "./components/NotFoundComponent.tsx";
+import "./index.css";
+import AboutView from "./pages/about/AboutView.tsx";
 import HomeView from "./pages/home/HomeView.tsx";
 import ProjectView from "./pages/project/ProjectView.tsx";
 import DetailProjectView from "./pages/project/detail/DetailProjectView.tsx";
-import NotFoundComponent from "./components/NotFoundComponent.tsx";
-import AboutView from "./pages/about/AboutView.tsx";
 
 const router = createBrowserRouter([
   {
