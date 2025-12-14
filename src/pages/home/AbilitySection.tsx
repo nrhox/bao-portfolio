@@ -63,7 +63,7 @@ function SkillItem({ text }: { text: string }) {
 export default function AbilitySection() {
   return (
     <section className="bg-white">
-      <div className="container py-10 sm:py-20">
+      <div className="container py-10 sm:py-10">
         <div className="flex">
           <motion.div
             variants={banner}

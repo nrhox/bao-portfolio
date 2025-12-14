@@ -5,7 +5,7 @@ import { AnimateFromBottom, AnimateFromLeft } from "../../utils/animate-motion";
 
 export default function ContactSection() {
   return (
-    <section className="bg-blue-300">
+    <section className="bg-white">
       <div className="container mx-auto px-4 pt-5 pb-10 sm:px-8 md:pt-10 md:pb-16">
         <motion.h2
           variants={AnimateFromLeft}

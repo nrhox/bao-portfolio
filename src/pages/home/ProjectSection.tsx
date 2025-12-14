@@ -10,7 +10,7 @@ const MotionLink = motion.create(Link);
 
 export default function ProjectSection() {
   return (
-    <section>
+    <section className="bg-white">
       <div className="container pt-10 pb-20 md:pt-14">
         <div className="w-full">
           <motion.h2

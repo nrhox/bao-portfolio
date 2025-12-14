@@ -28,7 +28,7 @@ const badgeVariants: Variants = {
 
 export default function WorkflowSection() {
   return (
-    <section className="bg-yellow-300 pt-10 pb-20">
+    <section className="bg-white pb-10">
       <div className="container pt-10 pb-10">
         <div className="flex w-full flex-col md:flex-row md:justify-between">
           <div className="mb-8 basis-3/12 md:mb-0">
