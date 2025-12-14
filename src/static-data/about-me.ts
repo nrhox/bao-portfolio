@@ -7,7 +7,7 @@ Buat saya, pemrograman itu tempat buat terus belajar dan bereksperimen 🔍. Kad
 `;
 
 export const MySummaryDescription =
-  "Awalnya cuma buat ngisi waktu, tapi malah jadi hobi yang terbawa sampai saat ini. Sekarang saya paling sering main di Golang dan TypeScript, dua bahasa yang kadang bikin pusing tapi menarik kalau udah dapet feel-nya.";
+  "Awalnya cuma gabut, malah kebablasan sampai sejauh ini. Sekarang saya paling sering main di Golang sama TypeScript, enak gess typesafety. Oiya saya saat ini belajar Brain Academy Online untuk menambah pengetahuan baru.";
 
 export const Filosofi =
   "Saya percaya bahwa kode adalah bentuk komunikasi. Jika orang lain bisa memahaminya dengan mudah, maka itu sudah menjadi nilai besar. Arah yang saya kejar selalu menuju ke stabilitas, struktur yang sehat, dan kualitas jangka panjang.";
