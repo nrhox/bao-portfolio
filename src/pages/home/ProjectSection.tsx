@@ -1,25 +1,41 @@
+import { motion } from "motion/react";
 import { Link } from "react-router";
-import { FeaturedProjects } from "../../static-data/project";
-import { FormatCounter } from "../../helpers/number";
 import ClassButtonVariant from "../../components/ClassButtonVariant";
 import ArrowRight from "../../components/icons/ArrowRight";
+import { FormatCounter } from "../../helpers/number";
+import { FeaturedProjects } from "../../static-data/project";
+import { AnimateFromBottom, AnimateFromLeft } from "../../utils/animate-motion";
+
+const MotionLink = motion.create(Link);
 
 export default function ProjectSection() {
   return (
     <section>
       <div className="container pt-10 pb-20 md:pt-14">
         <div className="w-full">
-          <h2 className="text-start text-3xl font-semibold md:text-center md:uppercase">
+          <motion.h2
+            variants={AnimateFromLeft}
+            initial="init"
+            whileInView="animate"
+            viewport={{ amount: 0.5 }}
+            transition={{ type: "spring", duration: 0.6, delay: 0.2 }}
+            className="text-start text-3xl font-semibold md:text-center md:uppercase"
+          >
             Latest Project
-          </h2>
+          </motion.h2>
           <div className="mt-6 flex w-full justify-center md:mt-9">
             <div className="flex w-full max-w-5xl flex-col divide-y-2 divide-black border-y-2 border-y-black">
               {FeaturedProjects.map((item, i) => (
-                <Link
+                <MotionLink
                   to={"/project/" + item.id}
                   draggable={false}
                   key={i}
                   className="group"
+                  variants={AnimateFromBottom}
+                  initial="init"
+                  whileInView="animate"
+                  viewport={{ amount: 0.9 }}
+                  transition={{ type: "spring", duration: 0.6, delay: 0.2 }}
                 >
                   <div
                     className="flex w-full items-center justify-between px-2 transition duration-100 ease-in-out group-hover:bg-cyan-100 group-active:scale-95 md:px-10"
@@ -32,22 +48,30 @@ export default function ProjectSection() {
                       {FormatCounter(i + 1, 3)}
                     </p>
                   </div>
-                </Link>
+                </MotionLink>
               ))}
             </div>
           </div>
           <div className="mt-7 flex items-center justify-center md:mt-10">
-            <Link
-              to="/project"
-              draggable={false}
-              className={ClassButtonVariant("secondary")}
+            <motion.div
+              variants={AnimateFromBottom}
+              initial="init"
+              whileInView="animate"
+              viewport={{ amount: 0.5 }}
+              transition={{ type: "spring", duration: 0.6, delay: 0.3 }}
             >
-              Lihat Lainnya
-              <ArrowRight
-                strokeWidth={2}
-                className="ml-1 size-4 transition duration-150 ease-in-out group-hover:translate-x-1.5 md:ml-2 md:size-5"
-              />
-            </Link>
+              <Link
+                to="/project"
+                draggable={false}
+                className={ClassButtonVariant("secondary")}
+              >
+                Lihat Lainnya
+                <ArrowRight
+                  strokeWidth={2}
+                  className="ml-1 size-4 transition duration-150 ease-in-out group-hover:translate-x-1.5 md:ml-2 md:size-5"
+                />
+              </Link>
+            </motion.div>
           </div>
         </div>
       </div>

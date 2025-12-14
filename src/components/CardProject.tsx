@@ -1,3 +1,4 @@
+import { motion } from "motion/react";
 import { FormatDate } from "../helpers/date";
 import type { tProject } from "../static-data/project";
 
@@ -12,10 +13,11 @@ export default function CardProject({ data }: tProps) {
       className="group flex h-full flex-col overflow-hidden rounded-xl border-2 border-black pb-4 transition-all duration-150 ease-in-out hover:-translate-1 hover:shadow-[5px_5px_#000000] active:translate-0 active:shadow-[0px_0px_#000000]"
     >
       {data.thumbnail && (
-        <img
+        <motion.img
           className="aspect-video border-b-2 object-cover object-center"
           src={data.thumbnail}
           alt={data.title}
+          layoutId={"thumbnail-project-" + data.id}
         />
       )}
       <div

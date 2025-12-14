@@ -1,11 +1,12 @@
+import { motion } from "motion/react";
 import { useNavigate, useParams } from "react-router";
-import { FindTech } from "../../../static-data/my-skill";
+import { CardInfo } from "../../../components/CardInfo";
 import CardSoftSkill from "../../../components/CardSoftSkill";
-import { MyProjects } from "../../../static-data/project";
+import CalenderIcon from "../../../components/icons/CalenderIcon";
 import NotFoundComponent from "../../../components/NotFoundComponent";
 import { FormatDate } from "../../../helpers/date";
-import CalenderIcon from "../../../components/icons/CalenderIcon";
-import { CardInfo } from "../../../components/CardInfo";
+import { FindTech } from "../../../static-data/my-skill";
+import { MyProjects } from "../../../static-data/project";
 
 export default function DetailProjectView() {
   const { id } = useParams();
@@ -42,11 +43,12 @@ export default function DetailProjectView() {
           </button>
         </div>
         {data.thumbnail && (
-          <div className="flex aspect-16/7 w-full items-center justify-center overflow-hidden bg-gray-200">
-            <img
+          <div className="flex aspect-16/7 w-full items-center justify-center overflow-hidden bg-white">
+            <motion.img
               src={data.thumbnail}
               alt={data.title}
               className="w-full object-cover object-center"
+              layoutId={"thumbnail-project-" + data.id}
             />
           </div>
         )}

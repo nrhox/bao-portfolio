@@ -1,5 +1,7 @@
+import { motion } from "motion/react";
 import { useState } from "react";
 import { NavLink } from "react-router";
+import { AnimateFromTop } from "../utils/animate-motion";
 
 type tMenu = {
   path: string;
@@ -16,7 +18,12 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header
+    <motion.header
+      variants={AnimateFromTop}
+      initial="init"
+      animate="animate"
+      viewport={{ amount: 0.5 }}
+      transition={{ type: "spring", duration: 0.6, delay: 0.4 }}
       className={`${open ? "fixed" : "sticky"} top-0 z-20 w-full border-b-2 border-b-black bg-white py-3 sm:py-0`}
     >
       <div className="container flex w-full justify-between">
@@ -100,6 +107,6 @@ export default function Navbar() {
           </div>
         </div>
       )}
-    </header>
+    </motion.header>
   );
 }

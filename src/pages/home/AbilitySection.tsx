@@ -1,5 +1,7 @@
+import { motion, stagger, type Variants } from "motion/react";
 import { Filosofi } from "../../static-data/about-me";
 import { Abilities } from "../../static-data/my-skill";
+import { AnimateFromBottom } from "../../utils/animate-motion";
 
 function CardBlock({
   title,
@@ -9,12 +11,28 @@ function CardBlock({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex h-fit flex-col rounded-xl border-2 border-black px-4 pt-2 pb-4 sm:px-6 sm:pt-4 sm:pb-8">
+    <motion.div
+      variants={AnimateFromBottom}
+      initial="init"
+      whileInView="animate"
+      transition={{ type: "spring", duration: 0.6 }}
+      viewport={{ amount: 1 }}
+      exit="exit"
+      className="flex h-fit flex-col rounded-xl border-2 border-black bg-white px-4 pt-2 pb-4 sm:px-6 sm:pt-4 sm:pb-8"
+    >
       <h2 className="text-xl font-bold sm:text-3xl">{title}</h2>
       <div className="mt-2 sm:mt-4">{children}</div>
-    </div>
+    </motion.div>
   );
 }
+
+const banner: Variants = {
+  animate: {
+    transition: {
+      delayChildren: stagger(0.4, { startDelay: 0.1 }),
+    },
+  },
+};
 
 function SkillItem({ text }: { text: string }) {
   return (
@@ -47,7 +65,12 @@ export default function AbilitySection() {
     <section className="bg-white">
       <div className="container py-10 sm:py-20">
         <div className="flex">
-          <div className="flex flex-col gap-5 md:flex-row">
+          <motion.div
+            variants={banner}
+            whileInView="animate"
+            animate="animate"
+            className="flex flex-col gap-5 md:flex-row"
+          >
             <div className="flex basis-4/10 flex-col gap-5">
               <CardBlock title="Kemampuan saya">
                 <div className="mt-2 flex flex-col gap-3 sm:mt-4">
@@ -84,7 +107,15 @@ export default function AbilitySection() {
                   </CardBlock>
                 </div>
               </div>
-              <div className="relative flex h-fit flex-col rounded-xl border-2 border-black px-5 pt-6 pb-5.5 sm:px-10 sm:pt-10 sm:pb-12">
+              <motion.div
+                variants={AnimateFromBottom}
+                initial="init"
+                whileInView="animate"
+                transition={{ type: "spring", duration: 0.6, delay: 0.2 }}
+                viewport={{ amount: 0.7 }}
+                exit="exit"
+                className="relative flex h-fit flex-col rounded-xl border-2 border-black px-5 pt-6 pb-5.5 sm:px-10 sm:pt-10 sm:pb-12"
+              >
                 <span className="absolute -top-7 left-2 h-fit text-8xl text-black/55 select-none sm:-top-10 sm:left-3 sm:text-9xl">
                   &#10077;
                 </span>
@@ -97,9 +128,9 @@ export default function AbilitySection() {
                 <span className="absolute right-3 -bottom-14 text-8xl text-black/55 select-none sm:-bottom-20 sm:text-9xl">
                   &#10078;
                 </span>
-              </div>
+              </motion.div>
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>
