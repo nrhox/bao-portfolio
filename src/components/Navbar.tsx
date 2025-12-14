@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { useState } from "react";
 import { NavLink } from "react-router";
-import { AnimateFromTop } from "../utils/animate-motion";
+import BaoLogo from "../assets/LogoBAO.png";
 
 type tMenu = {
   path: string;
@@ -18,17 +18,18 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <motion.header
-      variants={AnimateFromTop}
-      initial="init"
-      animate="animate"
-      viewport={{ amount: 0.5 }}
-      transition={{ type: "spring", duration: 0.6, delay: 0.4 }}
+    <header
       className={`${open ? "fixed" : "sticky"} top-0 z-20 w-full border-b-2 border-b-black bg-white py-3 sm:py-0`}
     >
       <div className="container flex w-full justify-between">
         <div className="flex items-center">
-          <div className="bg-black px-5 py-2 font-bold text-white">LOGO</div>
+          <motion.img
+            src={BaoLogo}
+            layoutId="bao-main-logo"
+            draggable={false}
+            className="max-h-14 select-none"
+            alt="Brain Academy Online Logo"
+          />
         </div>
 
         <div className="hidden gap-3 py-2.5 sm:flex">
@@ -107,6 +108,6 @@ export default function Navbar() {
           </div>
         </div>
       )}
-    </motion.header>
+    </header>
   );
 }
