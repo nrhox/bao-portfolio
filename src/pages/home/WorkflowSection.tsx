@@ -74,7 +74,7 @@ export default function WorkflowSection() {
                   delay: Math.min(i * 0.2, 0.6),
                 }}
               >
-                <CardSoftSkill skill={skill} subTitle={skill.difficulty} />
+                <CardSoftSkill skill={skill} />
               </motion.div>
             ))}
           </div>
